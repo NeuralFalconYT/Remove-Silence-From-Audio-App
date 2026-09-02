@@ -1,5 +1,7 @@
 # 🎵 Remove Silence From Audio
 
+### [⬇️ Download Silence Remover APK](https://github.com/NeuralFalconYT/Remove-Silence-From-Audio-App/raw/refs/heads/main/Silence%20Remover_1.0.apk)
+
 Remove unwanted silent parts from audio directly on your Android phone.
 
 No cloud processing. No audio uploads. No server queue.
