@@ -1,0 +1,6 @@
+{
+  "name": "Silence Remover",
+  "description": "Trim and remove unwanted silence from any audio format with precision minimum silence keep controls, waveform comparison, and instant export to Downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

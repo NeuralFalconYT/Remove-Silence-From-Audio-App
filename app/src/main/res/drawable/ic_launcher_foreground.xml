@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Audio Waveform Bars (Cyan & Violet Gradient) -->
+    <!-- Bar 1 -->
+    <path
+        android:pathData="M28,44 L28,64"
+        android:strokeWidth="4"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+    
+    <!-- Bar 2 (Taller) -->
+    <path
+        android:pathData="M36,34 L36,74"
+        android:strokeWidth="4"
+        android:strokeColor="#60A5FA"
+        android:strokeLineCap="round" />
+    
+    <!-- Bar 3 (Tall) -->
+    <path
+        android:pathData="M44,40 L44,68"
+        android:strokeWidth="4"
+        android:strokeColor="#818CF8"
+        android:strokeLineCap="round" />
+        
+    <!-- Silence Gap Cut (Dotted / Dashed flat line) -->
+    <path
+        android:pathData="M50,54 L58,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FB7185"
+        android:strokeLineCap="round" />
+        
+    <!-- Scissors / Cut mark -->
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M54,44 L57,49 L51,49 Z" />
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M54,64 L57,59 L51,59 Z" />
+
+    <!-- Bar 4 (Resumes active sound) -->
+    <path
+        android:pathData="M64,38 L64,70"
+        android:strokeWidth="4"
+        android:strokeColor="#A78BFA"
+        android:strokeLineCap="round" />
+        
+    <!-- Bar 5 (Taller) -->
+    <path
+        android:pathData="M72,30 L72,78"
+        android:strokeWidth="4"
+        android:strokeColor="#C084FC"
+        android:strokeLineCap="round" />
+        
+    <!-- Bar 6 -->
+    <path
+        android:pathData="M80,44 L80,64"
+        android:strokeWidth="4"
+        android:strokeColor="#F472B6"
+        android:strokeLineCap="round" />
+
+</vector>
